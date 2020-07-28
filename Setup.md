@@ -1,4 +1,3 @@
-### Setup
 1. Install Nods.js
 2. Install dependencies with setup programm.
 3. Make file named "guildsData.json" and write into it 
